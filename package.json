@@ -1,0 +1,51 @@
+{
+  "name": "agh-campaign-memory",
+  "version": "1.2.0",
+  "description": "战役记忆（campaign memory）：九模式的跨会话打法资产库——模型侧写/检索/全文/清单/删除七个记忆工具，按模式作用域跨会话沉淀；开场召回块（<agh-campaign-memory> 标记）给出本工作区高频记忆；FTS5 trigram 多词 OR 检索、bm25×30 天热度半衰混排、预览截断+全文按需读取、命中即计数；detect 30 天 / fingerprint 180 天时效与过期清理、同题刷新带回执、工作区超限冷淘汰归档。",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "author": "SeaOf0",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "campaign-memory",
+    "session-scoped",
+    "memory"
+  ],
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "lib"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeaOf0/dsh-redteam-model.git"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "战役记忆",
+          "summary": "九模式的跨会话战役记忆：随战沉淀打法/指纹/工具可用性/教训/检测指纹，开场召回，检索预览+全文按需计热度。",
+          "description": "把源包的宿主侧战役记忆映射到 AGH 插件面：ctx.tools 注册写入/检索/全文/清单/删除/召回块/统计七个工具，ctx.skills 注册方法论技能；源包装配期的标记化召回块改由 campaign_memory_recall 工具按需取回，Web 标签页的浏览与治理语义落在技能纪律里。存储使用 node:sqlite 落 <AGH_HOME>/campaign-memory/memory.db。"
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}

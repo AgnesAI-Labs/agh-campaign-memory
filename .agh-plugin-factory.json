@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-campaign-memory",
+  "version": "1.2.0",
+  "canonicalId": "npm:@dsh-external/dsh-campaign-memory@1.2.0",
+  "originRepo": "SeaOf0/dsh-redteam-model",
+  "sourceDigest": "sha256:99ab415eb74a273b1c8b367d1f15400981e895be8856984a46845c6cb86142c0",
+  "candidateDigest": "sha256:5b25e29a9bf76d840ace2e9186f0b408d8dff52c97cdae20a448f04b6bbb3de8",
+  "updatedAt": "2026-12-18T18:59:44.169Z"
+}
